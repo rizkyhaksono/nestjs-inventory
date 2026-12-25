@@ -39,7 +39,7 @@
     "reflect-metadata": "^0.2.2",
     "rxjs": "^7.8.2",
     "swagger-ui-express": "^5.0.1",
-    "uuid": "^11.1.1",
+    "uuid": "^14.0.3",
     "zod": "^4.6.7"
   },
   "devDependencies": {
@@ -94,6 +94,35 @@
   },
   "prisma": {
     "seed": "ts-node prisma/seed.ts"
+  },
+  "overrides": {
+    "deepmerge-ts": "8.0.3",
+    "effect": "3.22.6",
+    "@nestjs/cli": {
+      "glob": "14.0.9"
+    },
+    "jest": {
+      "glob": "14.0.9"
+    },
+    "jest-config": {
+      "glob": "14.0.9"
+    },
+    "jest-runtime": {
+      "glob": "14.0.9"
+    },
+    "@jest/reporters": {
+      "glob": "14.0.9"
+    },
+    "test-exclude": {
+      "glob": "14.0.9"
+    },
+    "minimatch": "11.0.23"
+  },
+  "resolutions": {
+    "deepmerge-ts": "8.0.3",
+    "effect": "3.22.6",
+    "glob": "14.0.9",
+    "minimatch": "11.0.23"
   },
   "husky": {
     "hooks": {
